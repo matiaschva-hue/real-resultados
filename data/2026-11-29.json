@@ -1,6 +1,6 @@
 {
  "fecha": "29.11.2026",
- "actualizado": "2026-11-28 07:28",
+ "actualizado": "2026-11-28 15:57",
  "paises": [
   {
    "id": "nl",
@@ -269,7 +269,7 @@
    },
    "fuente": "KNHB · hockey.nl (oficial)",
    "estado": "sin-fecha",
-   "consulta": "2026-11-28 07:28",
+   "consulta": "2026-11-28 15:57",
    "torneo": "Hoofdklasse"
   },
   {
@@ -282,7 +282,7 @@
    "tabla": {},
    "fuente": "Hockey Belgium · hockey.be (oficial)",
    "estado": "no-arranco",
-   "consulta": "2026-11-28 07:28",
+   "consulta": "2026-11-28 15:57",
    "torneo": "Belgian Hockey League"
   },
   {
@@ -296,7 +296,7 @@
    "goleadores": {},
    "fuente": "RFEH · resultadoshockey.isquad.es (oficial)",
    "estado": "no-arranco",
-   "consulta": "2026-11-28 07:28",
+   "consulta": "2026-11-28 15:57",
    "torneo": "Liga IATI · Iberdrola"
   },
   {
@@ -550,7 +550,7 @@
    },
    "fuente": "hockeybundesliga.de (oficial) + Flashscore",
    "estado": "sin-fecha",
-   "consulta": "2026-11-28 07:28",
+   "consulta": "2026-11-28 15:57",
    "torneo": "Bundesliga"
   },
   {
@@ -558,10 +558,67 @@
    "pais": "INGLATERRA",
    "pais_en": "ENGLAND",
    "liga": "PREMIER DIVISION",
-   "jor": {},
-   "jornada": "",
+   "jor": {
+    "f": "FECHA 11"
+   },
+   "jornada": "FECHA 11",
    "m": [],
-   "f": [],
+   "f": [
+    [
+     "University of Birmingham",
+     0,
+     5,
+     "Surbiton",
+     {
+      "d": "2026-11-28"
+     }
+    ],
+    [
+     "Durham University",
+     2,
+     2,
+     "Bowdon",
+     {
+      "d": "2026-11-28"
+     }
+    ],
+    [
+     "Loughborough Students",
+     2,
+     3,
+     "Reading",
+     {
+      "d": "2026-11-28"
+     }
+    ],
+    [
+     "University of Nottingham",
+     0,
+     2,
+     "East Grinstead",
+     {
+      "d": "2026-11-28"
+     }
+    ],
+    [
+     "Teddington",
+     0,
+     3,
+     "Hampstead & Westminster",
+     {
+      "d": "2026-11-28"
+     }
+    ],
+    [
+     "Wimbledon",
+     8,
+     0,
+     "Buckingham",
+     {
+      "d": "2026-11-28"
+     }
+    ]
+   ],
    "proximo": "",
    "tabla": {
     "m": [
@@ -653,93 +710,93 @@
     "f": [
      {
       "eq": "Surbiton",
-      "pts": 30,
-      "pj": 10,
-      "gf": 47,
+      "pts": 33,
+      "pj": 11,
+      "gf": 52,
       "gc": 5
      },
      {
       "eq": "Loughborough Students",
       "pts": 25,
-      "pj": 10,
-      "gf": 35,
-      "gc": 13
+      "pj": 11,
+      "gf": 37,
+      "gc": 16
      },
      {
       "eq": "Wimbledon",
-      "pts": 20,
-      "pj": 10,
-      "gf": 23,
-      "gc": 15
-     },
-     {
-      "eq": "Durham University",
-      "pts": 18,
-      "pj": 10,
-      "gf": 16,
+      "pts": 23,
+      "pj": 11,
+      "gf": 31,
       "gc": 15
      },
      {
       "eq": "East Grinstead",
-      "pts": 17,
-      "pj": 10,
-      "gf": 21,
+      "pts": 20,
+      "pj": 11,
+      "gf": 23,
       "gc": 21
+     },
+     {
+      "eq": "Durham University",
+      "pts": 19,
+      "pj": 11,
+      "gf": 18,
+      "gc": 17
+     },
+     {
+      "eq": "Reading",
+      "pts": 18,
+      "pj": 11,
+      "gf": 20,
+      "gc": 20
      },
      {
       "eq": "University of Birmingham",
       "pts": 16,
-      "pj": 10,
+      "pj": 11,
       "gf": 22,
-      "gc": 18
-     },
-     {
-      "eq": "Reading",
-      "pts": 15,
-      "pj": 10,
-      "gf": 17,
-      "gc": 18
+      "gc": 23
      },
      {
       "eq": "Bowdon",
-      "pts": 11,
-      "pj": 10,
-      "gf": 13,
-      "gc": 17
+      "pts": 12,
+      "pj": 11,
+      "gf": 15,
+      "gc": 19
+     },
+     {
+      "eq": "Hampstead & Westminster",
+      "pts": 10,
+      "pj": 11,
+      "gf": 14,
+      "gc": 16
      },
      {
       "eq": "Teddington",
       "pts": 10,
-      "pj": 10,
+      "pj": 11,
       "gf": 11,
-      "gc": 16
-     },
-     {
-      "eq": "Hampstead & Westminster",
-      "pts": 7,
-      "pj": 10,
-      "gf": 11,
-      "gc": 16
+      "gc": 19
      },
      {
       "eq": "University of Nottingham",
       "pts": 4,
-      "pj": 10,
+      "pj": 11,
       "gf": 7,
-      "gc": 27
+      "gc": 29
      },
      {
       "eq": "Buckingham",
       "pts": 0,
-      "pj": 10,
+      "pj": 11,
       "gf": 3,
-      "gc": 45
+      "gc": 53
      }
     ]
    },
    "fuente": "Flashscore",
-   "estado": "sin-fecha",
-   "consulta": "2026-11-28 07:28",
+   "estado": "jugada",
+   "consulta": "2026-11-28 15:57",
    "torneo": "Premier Division"
   },
   {
@@ -991,7 +1048,7 @@
    },
    "fuente": "Federhockey · federhockey.it (oficial)",
    "estado": "sin-fecha",
-   "consulta": "2026-11-28 07:28",
+   "consulta": "2026-11-28 15:57",
    "torneo": "Serie A Elite"
   },
   {
@@ -1336,8 +1393,165 @@
    },
    "fuente": "LarrySport TournamentTracker (AHBA)",
    "estado": "sin-fecha",
-   "consulta": "2026-11-28 07:28",
+   "consulta": "2026-11-28 15:57",
    "torneo": "Metropolitano"
+  },
+  {
+   "id": "ar-copa",
+   "pais": "ARGENTINA",
+   "pais_en": "ARGENTINA",
+   "liga": "COPA BUENOS AIRES · CAMPEONATO",
+   "jor": {},
+   "jornada": "RONDA:Final",
+   "m": [],
+   "f": [
+    [
+     "San Fernando",
+     2,
+     2,
+     "S. Bárbara",
+     {
+      "d": "2026-11-28",
+      "so": [
+       1,
+       4
+      ],
+      "fase": "Final"
+     }
+    ]
+   ],
+   "tabla": {},
+   "goleadores": {
+    "m": [
+     {
+      "nom": "Poletti, Bautista",
+      "eq": "MITRE",
+      "g": 7,
+      "pj": 3
+     },
+     {
+      "nom": "Suarez, Tomas Agustin",
+      "eq": "G. Y ESGRIMA",
+      "g": 6,
+      "pj": 3
+     },
+     {
+      "nom": "Ferrero Farias, Lautaro",
+      "eq": "SAN FERNANDO",
+      "g": 4,
+      "pj": 3
+     },
+     {
+      "nom": "Busquets, Santiago",
+      "eq": "S. BARBARA",
+      "g": 3,
+      "pj": 3
+     },
+     {
+      "nom": "Fernandez, Juan Pedro",
+      "eq": "S. BARBARA",
+      "g": 3,
+      "pj": 3
+     },
+     {
+      "nom": "Ganly, Marc",
+      "eq": "HURLING",
+      "g": 3,
+      "pj": 3
+     },
+     {
+      "nom": "Pastor, Joaquin",
+      "eq": "HURLING",
+      "g": 3,
+      "pj": 3
+     },
+     {
+      "nom": "Pietta, Mateo",
+      "eq": "G. Y ESGRIMA",
+      "g": 3,
+      "pj": 3
+     },
+     {
+      "nom": "Andino, Alan",
+      "eq": "BANADE",
+      "g": 3,
+      "pj": 2
+     },
+     {
+      "nom": "Infanzon, Ramiro Nicolas",
+      "eq": "DUCILO",
+      "g": 3,
+      "pj": 2
+     }
+    ],
+    "f": [
+     {
+      "nom": "Alimenti, Catalina",
+      "eq": "G. Y ESGRIMA",
+      "g": 4,
+      "pj": 4
+     },
+     {
+      "nom": "Sala, Morena",
+      "eq": "RIVER PLATE",
+      "g": 4,
+      "pj": 3
+     },
+     {
+      "nom": "Santin, Agostina Sol",
+      "eq": "SAN LORENZO",
+      "g": 4,
+      "pj": 2
+     },
+     {
+      "nom": "Bueloni, Julieta",
+      "eq": "S. BARBARA",
+      "g": 3,
+      "pj": 5
+     },
+     {
+      "nom": "Meira, Victoria",
+      "eq": "S. BARBARA",
+      "g": 3,
+      "pj": 4
+     },
+     {
+      "nom": "Ovejero, Aylin Trinidad",
+      "eq": "LOMAS",
+      "g": 3,
+      "pj": 4
+     },
+     {
+      "nom": "Piccardo, Alina",
+      "eq": "SAN FERNANDO",
+      "g": 3,
+      "pj": 4
+     },
+     {
+      "nom": "Ambrosini, Chiara",
+      "eq": "FERRO C. O.",
+      "g": 3,
+      "pj": 1
+     },
+     {
+      "nom": "Guignet Guiñazu, Sol",
+      "eq": "G. Y ESGRIMA",
+      "g": 2,
+      "pj": 4
+     },
+     {
+      "nom": "Mariani, Martina",
+      "eq": "S. BARBARA",
+      "g": 2,
+      "pj": 4
+     }
+    ]
+   },
+   "fuente": "LarrySport TournamentTracker (AHBA)",
+   "estado": "jugada",
+   "consulta": "2026-11-28 15:57",
+   "grupo": "ar",
+   "torneo": "Copa Buenos Aires"
   },
   {
    "id": "fr",
@@ -1605,7 +1819,7 @@
    },
    "fuente": "FFH · championnats.ffhockey.org (oficial)",
    "estado": "sin-fecha",
-   "consulta": "2026-11-28 07:28",
+   "consulta": "2026-11-28 15:57",
    "torneo": "Élite"
   },
   {
@@ -1621,7 +1835,7 @@
    "tabla": {},
    "fuente": "Flashscore",
    "estado": "no-arranco",
-   "consulta": "2026-11-28 07:28",
+   "consulta": "2026-11-28 15:57",
    "goleadores": {
     "m": [
      {
