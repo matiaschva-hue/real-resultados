@@ -1,6 +1,6 @@
 {
  "fecha": "29.11.2026",
- "actualizado": "2026-11-28 15:57",
+ "actualizado": "2026-11-28 21:39",
  "paises": [
   {
    "id": "nl",
@@ -269,7 +269,7 @@
    },
    "fuente": "KNHB · hockey.nl (oficial)",
    "estado": "sin-fecha",
-   "consulta": "2026-11-28 15:57",
+   "consulta": "2026-11-28 21:39",
    "torneo": "Hoofdklasse"
   },
   {
@@ -282,7 +282,7 @@
    "tabla": {},
    "fuente": "Hockey Belgium · hockey.be (oficial)",
    "estado": "no-arranco",
-   "consulta": "2026-11-28 15:57",
+   "consulta": "2026-11-28 21:39",
    "torneo": "Belgian Hockey League"
   },
   {
@@ -296,7 +296,7 @@
    "goleadores": {},
    "fuente": "RFEH · resultadoshockey.isquad.es (oficial)",
    "estado": "no-arranco",
-   "consulta": "2026-11-28 15:57",
+   "consulta": "2026-11-28 21:39",
    "torneo": "Liga IATI · Iberdrola"
   },
   {
@@ -550,7 +550,7 @@
    },
    "fuente": "hockeybundesliga.de (oficial) + Flashscore",
    "estado": "sin-fecha",
-   "consulta": "2026-11-28 15:57",
+   "consulta": "2026-11-28 21:39",
    "torneo": "Bundesliga"
   },
   {
@@ -559,10 +559,66 @@
    "pais_en": "ENGLAND",
    "liga": "PREMIER DIVISION",
    "jor": {
+    "m": "FECHA 11",
     "f": "FECHA 11"
    },
    "jornada": "FECHA 11",
-   "m": [],
+   "m": [
+    [
+     "Beeston",
+     3,
+     2,
+     "Reading",
+     {
+      "d": "2026-11-28"
+     }
+    ],
+    [
+     "Cardiff & Met",
+     2,
+     1,
+     "Bowdon",
+     {
+      "d": "2026-11-28"
+     }
+    ],
+    [
+     "University of Exeter",
+     6,
+     1,
+     "Oxted",
+     {
+      "d": "2026-11-28"
+     }
+    ],
+    [
+     "Holcombe",
+     4,
+     2,
+     "East Grinstead",
+     {
+      "d": "2026-11-28"
+     }
+    ],
+    [
+     "Surbiton",
+     4,
+     1,
+     "Hampstead & Westminster",
+     {
+      "d": "2026-11-28"
+     }
+    ],
+    [
+     "Wimbledon",
+     3,
+     4,
+     "Old Georgians",
+     {
+      "d": "2026-11-28"
+     }
+    ]
+   ],
    "f": [
     [
      "University of Birmingham",
@@ -624,87 +680,87 @@
     "m": [
      {
       "eq": "Surbiton",
-      "pts": 30,
-      "pj": 10,
-      "gf": 50,
-      "gc": 11
+      "pts": 33,
+      "pj": 11,
+      "gf": 54,
+      "gc": 12
+     },
+     {
+      "eq": "Old Georgians",
+      "pts": 28,
+      "pj": 11,
+      "gf": 60,
+      "gc": 16
      },
      {
       "eq": "Wimbledon",
       "pts": 27,
-      "pj": 10,
-      "gf": 55,
-      "gc": 19
-     },
-     {
-      "eq": "Old Georgians",
-      "pts": 25,
-      "pj": 10,
-      "gf": 56,
-      "gc": 13
+      "pj": 11,
+      "gf": 58,
+      "gc": 23
      },
      {
       "eq": "Holcombe",
-      "pts": 18,
-      "pj": 10,
-      "gf": 34,
-      "gc": 27
+      "pts": 21,
+      "pj": 11,
+      "gf": 38,
+      "gc": 29
      },
      {
       "eq": "Hampstead & Westminster",
       "pts": 16,
-      "pj": 10,
-      "gf": 27,
-      "gc": 25
+      "pj": 11,
+      "gf": 28,
+      "gc": 29
      },
      {
       "eq": "East Grinstead",
       "pts": 14,
-      "pj": 10,
-      "gf": 17,
-      "gc": 30
+      "pj": 11,
+      "gf": 19,
+      "gc": 34
+     },
+     {
+      "eq": "Beeston",
+      "pts": 13,
+      "pj": 11,
+      "gf": 24,
+      "gc": 33
      },
      {
       "eq": "Reading",
       "pts": 11,
-      "pj": 10,
-      "gf": 18,
-      "gc": 28
+      "pj": 11,
+      "gf": 20,
+      "gc": 31
      },
      {
-      "eq": "Beeston",
+      "eq": "University of Exeter",
       "pts": 10,
       "pj": 10,
-      "gf": 21,
-      "gc": 31
+      "gf": 25,
+      "gc": 36
      },
      {
       "eq": "Oxted",
       "pts": 8,
-      "pj": 10,
-      "gf": 21,
-      "gc": 37
-     },
-     {
-      "eq": "University of Exeter",
-      "pts": 7,
-      "pj": 9,
-      "gf": 19,
-      "gc": 35
+      "pj": 11,
+      "gf": 22,
+      "gc": 43
      },
      {
       "eq": "Cardiff & Met",
-      "pts": 2,
-      "pj": 10,
-      "gf": 12,
-      "gc": 41
+      "pts": 5,
+      "pj": 11,
+      "gf": 14,
+      "gc": 42
      },
      {
       "eq": "Bowdon",
       "pts": 1,
-      "pj": 9,
-      "gf": 13,
-      "gc": 46
+      "pj": 10,
+      "gf": 14,
+      "gc": 48
      }
     ],
     "f": [
@@ -796,7 +852,7 @@
    },
    "fuente": "Flashscore",
    "estado": "jugada",
-   "consulta": "2026-11-28 15:57",
+   "consulta": "2026-11-28 21:39",
    "torneo": "Premier Division"
   },
   {
@@ -1048,7 +1104,7 @@
    },
    "fuente": "Federhockey · federhockey.it (oficial)",
    "estado": "sin-fecha",
-   "consulta": "2026-11-28 15:57",
+   "consulta": "2026-11-28 21:39",
    "torneo": "Serie A Elite"
   },
   {
@@ -1393,7 +1449,7 @@
    },
    "fuente": "LarrySport TournamentTracker (AHBA)",
    "estado": "sin-fecha",
-   "consulta": "2026-11-28 15:57",
+   "consulta": "2026-11-28 21:39",
    "torneo": "Metropolitano"
   },
   {
@@ -1403,7 +1459,18 @@
    "liga": "COPA BUENOS AIRES · CAMPEONATO",
    "jor": {},
    "jornada": "RONDA:Final",
-   "m": [],
+   "m": [
+    [
+     "San Fernando",
+     1,
+     0,
+     "Mitre",
+     {
+      "d": "2026-11-28",
+      "fase": "Final"
+     }
+    ]
+   ],
    "f": [
     [
      "San Fernando",
@@ -1427,7 +1494,7 @@
       "nom": "Poletti, Bautista",
       "eq": "MITRE",
       "g": 7,
-      "pj": 3
+      "pj": 4
      },
      {
       "nom": "Suarez, Tomas Agustin",
@@ -1439,7 +1506,7 @@
       "nom": "Ferrero Farias, Lautaro",
       "eq": "SAN FERNANDO",
       "g": 4,
-      "pj": 3
+      "pj": 4
      },
      {
       "nom": "Busquets, Santiago",
@@ -1549,7 +1616,7 @@
    },
    "fuente": "LarrySport TournamentTracker (AHBA)",
    "estado": "jugada",
-   "consulta": "2026-11-28 15:57",
+   "consulta": "2026-11-28 21:39",
    "grupo": "ar",
    "torneo": "Copa Buenos Aires"
   },
@@ -1819,7 +1886,7 @@
    },
    "fuente": "FFH · championnats.ffhockey.org (oficial)",
    "estado": "sin-fecha",
-   "consulta": "2026-11-28 15:57",
+   "consulta": "2026-11-28 21:39",
    "torneo": "Élite"
   },
   {
@@ -1835,7 +1902,7 @@
    "tabla": {},
    "fuente": "Flashscore",
    "estado": "no-arranco",
-   "consulta": "2026-11-28 15:57",
+   "consulta": "2026-11-28 21:39",
    "goleadores": {
     "m": [
      {
