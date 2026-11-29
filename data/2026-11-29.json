@@ -1,6 +1,6 @@
 {
  "fecha": "29.11.2026",
- "actualizado": "2026-11-29 05:47",
+ "actualizado": "2026-11-29 14:52",
  "paises": [
   {
    "id": "nl",
@@ -269,7 +269,7 @@
    },
    "fuente": "KNHB · hockey.nl (oficial)",
    "estado": "sin-fecha",
-   "consulta": "2026-11-29 05:47",
+   "consulta": "2026-11-29 14:52",
    "torneo": "Hoofdklasse"
   },
   {
@@ -282,7 +282,7 @@
    "tabla": {},
    "fuente": "Hockey Belgium · hockey.be (oficial)",
    "estado": "no-arranco",
-   "consulta": "2026-11-29 05:47",
+   "consulta": "2026-11-29 14:52",
    "torneo": "Belgian Hockey League"
   },
   {
@@ -295,9 +295,20 @@
    "tabla": {},
    "goleadores": {},
    "fuente": "RFEH · resultadoshockey.isquad.es (oficial)",
-   "estado": "no-arranco",
-   "consulta": "2026-11-29 05:47",
-   "torneo": "Liga IATI · Iberdrola"
+   "estado": "jugada",
+   "consulta": "2026-11-29 14:52",
+   "torneo": "Liga IATI · Iberdrola",
+   "m": [
+    [
+     "Complutense",
+     2,
+     3,
+     "Polo",
+     {
+      "d": "2026-11-29"
+     }
+    ]
+   ]
   },
   {
    "id": "de",
@@ -550,7 +561,7 @@
    },
    "fuente": "hockeybundesliga.de (oficial) + Flashscore",
    "estado": "sin-fecha",
-   "consulta": "2026-11-29 05:47",
+   "consulta": "2026-11-29 14:52",
    "torneo": "Bundesliga"
   },
   {
@@ -559,11 +570,20 @@
    "pais_en": "ENGLAND",
    "liga": "PREMIER DIVISION",
    "jor": {
-    "m": "FECHA 11",
+    "m": "FECHAS 10 Y 11",
     "f": "FECHA 11"
    },
-   "jornada": "FECHA 11",
+   "jornada": "FECHAS 10 Y 11",
    "m": [
+    [
+     "Bowdon",
+     2,
+     5,
+     "University of Exeter",
+     {
+      "d": "2026-11-29"
+     }
+    ],
     [
      "Beeston",
      3,
@@ -721,6 +741,13 @@
       "gc": 34
      },
      {
+      "eq": "University of Exeter",
+      "pts": 13,
+      "pj": 11,
+      "gf": 30,
+      "gc": 38
+     },
+     {
       "eq": "Beeston",
       "pts": 13,
       "pj": 11,
@@ -733,13 +760,6 @@
       "pj": 11,
       "gf": 20,
       "gc": 31
-     },
-     {
-      "eq": "University of Exeter",
-      "pts": 10,
-      "pj": 10,
-      "gf": 25,
-      "gc": 36
      },
      {
       "eq": "Oxted",
@@ -758,9 +778,9 @@
      {
       "eq": "Bowdon",
       "pts": 1,
-      "pj": 10,
-      "gf": 14,
-      "gc": 48
+      "pj": 11,
+      "gf": 16,
+      "gc": 53
      }
     ],
     "f": [
@@ -852,7 +872,7 @@
    },
    "fuente": "Flashscore",
    "estado": "jugada",
-   "consulta": "2026-11-29 05:47",
+   "consulta": "2026-11-29 14:52",
    "torneo": "Premier Division"
   },
   {
@@ -1104,7 +1124,7 @@
    },
    "fuente": "Federhockey · federhockey.it (oficial)",
    "estado": "sin-fecha",
-   "consulta": "2026-11-29 05:47",
+   "consulta": "2026-11-29 14:52",
    "torneo": "Serie A Elite"
   },
   {
@@ -1449,7 +1469,7 @@
    },
    "fuente": "LarrySport TournamentTracker (AHBA)",
    "estado": "sin-fecha",
-   "consulta": "2026-11-29 05:47",
+   "consulta": "2026-11-29 14:52",
    "torneo": "Metropolitano"
   },
   {
@@ -1616,7 +1636,7 @@
    },
    "fuente": "LarrySport TournamentTracker (AHBA)",
    "estado": "jugada",
-   "consulta": "2026-11-29 05:47",
+   "consulta": "2026-11-29 14:52",
    "grupo": "ar",
    "torneo": "Copa Buenos Aires"
   },
@@ -1886,7 +1906,7 @@
    },
    "fuente": "FFH · championnats.ffhockey.org (oficial)",
    "estado": "sin-fecha",
-   "consulta": "2026-11-29 05:47",
+   "consulta": "2026-11-29 14:52",
    "torneo": "Élite"
   },
   {
@@ -1902,7 +1922,7 @@
    "tabla": {},
    "fuente": "Flashscore",
    "estado": "no-arranco",
-   "consulta": "2026-11-29 05:47",
+   "consulta": "2026-11-29 14:52",
    "goleadores": {
     "m": [
      {
