@@ -1,6 +1,6 @@
 {
  "fecha": "29.11.2026",
- "actualizado": "2026-11-29 14:52",
+ "actualizado": "2026-11-29 21:17",
  "paises": [
   {
    "id": "nl",
@@ -269,7 +269,7 @@
    },
    "fuente": "KNHB · hockey.nl (oficial)",
    "estado": "sin-fecha",
-   "consulta": "2026-11-29 14:52",
+   "consulta": "2026-11-29 21:17",
    "torneo": "Hoofdklasse"
   },
   {
@@ -282,7 +282,7 @@
    "tabla": {},
    "fuente": "Hockey Belgium · hockey.be (oficial)",
    "estado": "no-arranco",
-   "consulta": "2026-11-29 14:52",
+   "consulta": "2026-11-29 21:17",
    "torneo": "Belgian Hockey League"
   },
   {
@@ -296,14 +296,115 @@
    "goleadores": {},
    "fuente": "RFEH · resultadoshockey.isquad.es (oficial)",
    "estado": "jugada",
-   "consulta": "2026-11-29 14:52",
+   "consulta": "2026-11-29 21:17",
    "torneo": "Liga IATI · Iberdrola",
    "m": [
+    [
+     "C.D. Terrassa",
+     2,
+     0,
+     "Tenis",
+     {
+      "d": "2026-11-29"
+     }
+    ],
+    [
+     "Campo",
+     1,
+     1,
+     "Atletic Terrassa",
+     {
+      "d": "2026-11-29"
+     }
+    ],
     [
      "Complutense",
      2,
      3,
      "Polo",
+     {
+      "d": "2026-11-29"
+     }
+    ],
+    [
+     "Egara",
+     8,
+     1,
+     "Carpesa",
+     {
+      "d": "2026-11-29"
+     }
+    ],
+    [
+     "Junior",
+     5,
+     1,
+     "Barcelona",
+     {
+      "d": "2026-11-29"
+     }
+    ],
+    [
+     "Sardinero",
+     3,
+     2,
+     "Taburiente",
+     {
+      "d": "2026-11-29"
+     }
+    ]
+   ],
+   "f": [
+    [
+     "Egara",
+     1,
+     2,
+     "Atletic Terrassa",
+     {
+      "d": "2026-11-29"
+     }
+    ],
+    [
+     "FC Valencia",
+     1,
+     5,
+     "Campo",
+     {
+      "d": "2026-11-29"
+     }
+    ],
+    [
+     "Polo",
+     6,
+     1,
+     "Real Sociedad",
+     {
+      "d": "2026-11-29"
+     }
+    ],
+    [
+     "Sardinero",
+     2,
+     2,
+     "C.D. Terrassa",
+     {
+      "d": "2026-11-29"
+     }
+    ],
+    [
+     "Taburiente",
+     1,
+     6,
+     "Complutense",
+     {
+      "d": "2026-11-29"
+     }
+    ],
+    [
+     "Tenis",
+     1,
+     3,
+     "Junior",
      {
       "d": "2026-11-29"
      }
@@ -561,7 +662,7 @@
    },
    "fuente": "hockeybundesliga.de (oficial) + Flashscore",
    "estado": "sin-fecha",
-   "consulta": "2026-11-29 14:52",
+   "consulta": "2026-11-29 21:17",
    "torneo": "Bundesliga"
   },
   {
@@ -872,7 +973,7 @@
    },
    "fuente": "Flashscore",
    "estado": "jugada",
-   "consulta": "2026-11-29 14:52",
+   "consulta": "2026-11-29 21:17",
    "torneo": "Premier Division"
   },
   {
@@ -1124,7 +1225,7 @@
    },
    "fuente": "Federhockey · federhockey.it (oficial)",
    "estado": "sin-fecha",
-   "consulta": "2026-11-29 14:52",
+   "consulta": "2026-11-29 21:17",
    "torneo": "Serie A Elite"
   },
   {
@@ -1469,7 +1570,7 @@
    },
    "fuente": "LarrySport TournamentTracker (AHBA)",
    "estado": "sin-fecha",
-   "consulta": "2026-11-29 14:52",
+   "consulta": "2026-11-29 21:17",
    "torneo": "Metropolitano"
   },
   {
@@ -1636,7 +1737,7 @@
    },
    "fuente": "LarrySport TournamentTracker (AHBA)",
    "estado": "jugada",
-   "consulta": "2026-11-29 14:52",
+   "consulta": "2026-11-29 21:17",
    "grupo": "ar",
    "torneo": "Copa Buenos Aires"
   },
@@ -1906,7 +2007,7 @@
    },
    "fuente": "FFH · championnats.ffhockey.org (oficial)",
    "estado": "sin-fecha",
-   "consulta": "2026-11-29 14:52",
+   "consulta": "2026-11-29 21:17",
    "torneo": "Élite"
   },
   {
@@ -1922,7 +2023,7 @@
    "tabla": {},
    "fuente": "Flashscore",
    "estado": "no-arranco",
-   "consulta": "2026-11-29 14:52",
+   "consulta": "2026-11-29 21:17",
    "goleadores": {
     "m": [
      {
