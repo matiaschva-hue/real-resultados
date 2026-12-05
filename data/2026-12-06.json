@@ -1,6 +1,6 @@
 {
  "fecha": "06.12.2026",
- "actualizado": "2026-12-05 00:38",
+ "actualizado": "2026-12-05 10:21",
  "paises": [
   {
    "id": "nl",
@@ -269,7 +269,7 @@
    },
    "fuente": "KNHB · hockey.nl (oficial)",
    "estado": "sin-fecha",
-   "consulta": "2026-12-05 00:38",
+   "consulta": "2026-12-05 10:21",
    "torneo": "Hoofdklasse"
   },
   {
@@ -282,7 +282,7 @@
    "tabla": {},
    "fuente": "Hockey Belgium · hockey.be (oficial)",
    "estado": "no-arranco",
-   "consulta": "2026-12-05 00:38",
+   "consulta": "2026-12-05 10:21",
    "torneo": "Belgian Hockey League"
   },
   {
@@ -296,7 +296,7 @@
    "goleadores": {},
    "fuente": "RFEH · resultadoshockey.isquad.es (oficial)",
    "estado": "no-arranco",
-   "consulta": "2026-12-05 00:38",
+   "consulta": "2026-12-05 10:21",
    "torneo": "Liga IATI · Iberdrola"
   },
   {
@@ -550,7 +550,7 @@
    },
    "fuente": "hockeybundesliga.de (oficial) + Flashscore",
    "estado": "sin-fecha",
-   "consulta": "2026-12-05 00:38",
+   "consulta": "2026-12-05 10:21",
    "torneo": "Bundesliga"
   },
   {
@@ -739,7 +739,7 @@
    },
    "fuente": "Flashscore",
    "estado": "sin-fecha",
-   "consulta": "2026-12-05 00:38",
+   "consulta": "2026-12-05 10:21",
    "torneo": "Premier Division"
   },
   {
@@ -991,7 +991,7 @@
    },
    "fuente": "Federhockey · federhockey.it (oficial)",
    "estado": "sin-fecha",
-   "consulta": "2026-12-05 00:38",
+   "consulta": "2026-12-05 10:21",
    "torneo": "Serie A Elite"
   },
   {
@@ -1336,7 +1336,7 @@
    },
    "fuente": "LarrySport TournamentTracker (AHBA)",
    "estado": "sin-fecha",
-   "consulta": "2026-12-05 00:38",
+   "consulta": "2026-12-05 10:21",
    "torneo": "Metropolitano"
   },
   {
@@ -1605,7 +1605,7 @@
    },
    "fuente": "FFH · championnats.ffhockey.org (oficial)",
    "estado": "sin-fecha",
-   "consulta": "2026-12-05 00:38",
+   "consulta": "2026-12-05 10:21",
    "torneo": "Élite"
   },
   {
@@ -1617,6 +1617,15 @@
    "jornada": "",
    "m": [
     [
+     "Tassie Tigers",
+     2,
+     0,
+     "Perth Thundersticks",
+     {
+      "d": "2026-12-05"
+     }
+    ],
+    [
      "HC Melbourne",
      4,
      5,
@@ -1627,6 +1636,15 @@
     ]
    ],
    "f": [
+    [
+     "HC Melbourne",
+     2,
+     4,
+     "NSW Pride",
+     {
+      "d": "2026-12-05"
+     }
+    ],
     [
      "Perth Thundersticks",
      4,
@@ -1640,7 +1658,7 @@
    "tabla": {},
    "fuente": "Flashscore",
    "estado": "jugada",
-   "consulta": "2026-12-05 00:38",
+   "consulta": "2026-12-05 10:21",
    "goleadores": {
     "m": [
      {
@@ -1706,18 +1724,23 @@
       "g": 7
      },
      {
+      "nom": "Patterson, Amalia",
+      "eq": "NSW Pride",
+      "g": 7
+     },
+     {
       "nom": "Howell, Mihaylia",
       "eq": "HC Melbourne",
-      "g": 5
+      "g": 6
+     },
+     {
+      "nom": "Wilson, Abby",
+      "eq": "NSW Pride",
+      "g": 6
      },
      {
       "nom": "Kershaw, Stephanie",
       "eq": "Brisbane Blaze",
-      "g": 5
-     },
-     {
-      "nom": "Patterson, Amalia",
-      "eq": "NSW Pride",
       "g": 5
      },
      {
@@ -1737,11 +1760,6 @@
      },
      {
       "nom": "Evans, Naomi",
-      "eq": "Canberra Chill",
-      "g": 4
-     },
-     {
-      "nom": "Krings, Lynn",
       "eq": "Canberra Chill",
       "g": 4
      }
