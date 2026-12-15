@@ -1,6 +1,6 @@
 {
  "fecha": "13.12.2026",
- "actualizado": "2026-12-14 10:57",
+ "actualizado": "2026-12-15 08:24",
  "paises": [
   {
    "id": "nl",
@@ -269,7 +269,7 @@
    },
    "fuente": "KNHB · hockey.nl (oficial)",
    "estado": "sin-fecha",
-   "consulta": "2026-12-14 10:57",
+   "consulta": "2026-12-15 08:24",
    "torneo": "Hoofdklasse"
   },
   {
@@ -282,7 +282,7 @@
    "tabla": {},
    "fuente": "Hockey Belgium · hockey.be (oficial)",
    "estado": "no-arranco",
-   "consulta": "2026-12-14 10:57",
+   "consulta": "2026-12-15 08:24",
    "torneo": "Belgian Hockey League"
   },
   {
@@ -296,7 +296,7 @@
    "goleadores": {},
    "fuente": "RFEH · resultadoshockey.isquad.es (oficial)",
    "estado": "no-arranco",
-   "consulta": "2026-12-14 10:57",
+   "consulta": "2026-12-15 08:24",
    "torneo": "Liga IATI · Iberdrola"
   },
   {
@@ -550,7 +550,7 @@
    },
    "fuente": "hockeybundesliga.de (oficial) + Flashscore",
    "estado": "sin-fecha",
-   "consulta": "2026-12-14 10:57",
+   "consulta": "2026-12-15 08:24",
    "torneo": "Bundesliga"
   },
   {
@@ -606,48 +606,6 @@
       "pj": 11,
       "gf": 19,
       "gc": 34
-     },
-     {
-      "eq": "University of Exeter",
-      "pts": 13,
-      "pj": 11,
-      "gf": 30,
-      "gc": 38
-     },
-     {
-      "eq": "Beeston",
-      "pts": 13,
-      "pj": 11,
-      "gf": 24,
-      "gc": 33
-     },
-     {
-      "eq": "Reading",
-      "pts": 11,
-      "pj": 11,
-      "gf": 20,
-      "gc": 31
-     },
-     {
-      "eq": "Oxted",
-      "pts": 8,
-      "pj": 11,
-      "gf": 22,
-      "gc": 43
-     },
-     {
-      "eq": "Cardiff & Met",
-      "pts": 5,
-      "pj": 11,
-      "gf": 14,
-      "gc": 42
-     },
-     {
-      "eq": "Bowdon",
-      "pts": 1,
-      "pj": 11,
-      "gf": 16,
-      "gc": 53
      }
     ],
     "f": [
@@ -692,54 +650,12 @@
       "pj": 11,
       "gf": 20,
       "gc": 20
-     },
-     {
-      "eq": "University of Birmingham",
-      "pts": 16,
-      "pj": 11,
-      "gf": 22,
-      "gc": 23
-     },
-     {
-      "eq": "Bowdon",
-      "pts": 12,
-      "pj": 11,
-      "gf": 15,
-      "gc": 19
-     },
-     {
-      "eq": "Hampstead & Westminster",
-      "pts": 10,
-      "pj": 11,
-      "gf": 14,
-      "gc": 16
-     },
-     {
-      "eq": "Teddington",
-      "pts": 10,
-      "pj": 11,
-      "gf": 11,
-      "gc": 19
-     },
-     {
-      "eq": "University of Nottingham",
-      "pts": 4,
-      "pj": 11,
-      "gf": 7,
-      "gc": 29
-     },
-     {
-      "eq": "Buckingham",
-      "pts": 0,
-      "pj": 11,
-      "gf": 3,
-      "gc": 53
      }
     ]
    },
    "fuente": "Flashscore",
    "estado": "sin-fecha",
-   "consulta": "2026-12-14 10:57",
+   "consulta": "2026-12-15 08:24",
    "torneo": "Premier Division"
   },
   {
@@ -991,7 +907,7 @@
    },
    "fuente": "Federhockey · federhockey.it (oficial)",
    "estado": "sin-fecha",
-   "consulta": "2026-12-14 10:57",
+   "consulta": "2026-12-15 08:24",
    "torneo": "Serie A Elite"
   },
   {
@@ -1336,7 +1252,7 @@
    },
    "fuente": "LarrySport TournamentTracker (AHBA)",
    "estado": "sin-fecha",
-   "consulta": "2026-12-14 10:57",
+   "consulta": "2026-12-15 08:24",
    "torneo": "Metropolitano"
   },
   {
@@ -1380,6 +1296,16 @@
       ],
       "fase": "RR"
      }
+    ],
+    [
+     "Netherlands",
+     2,
+     3,
+     "Belgium",
+     {
+      "d": "2026-12-14",
+      "fase": "RR"
+     }
     ]
    ],
    "f": [
@@ -1418,7 +1344,7 @@
    "tabla": {},
    "fuente": "European Hockey Federation · eurohockey.altiusrt.com (oficial)",
    "estado": "jugada",
-   "consulta": "2026-12-14 10:57",
+   "consulta": "2026-12-15 08:24",
    "grupo": "int",
    "flag": "un",
    "selecciones": true,
@@ -1690,7 +1616,7 @@
    },
    "fuente": "FFH · championnats.ffhockey.org (oficial)",
    "estado": "sin-fecha",
-   "consulta": "2026-12-14 10:57",
+   "consulta": "2026-12-15 08:24",
    "torneo": "Élite"
   },
   {
@@ -1706,7 +1632,7 @@
    "tabla": {},
    "fuente": "Flashscore",
    "estado": "no-arranco",
-   "consulta": "2026-12-14 10:57",
+   "consulta": "2026-12-15 08:24",
    "goleadores": {
     "m": [
      {
