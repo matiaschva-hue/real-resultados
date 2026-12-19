@@ -1,6 +1,6 @@
 {
  "fecha": "20.12.2026",
- "actualizado": "2026-12-19 11:11",
+ "actualizado": "2026-12-19 15:28",
  "paises": [
   {
    "id": "nl",
@@ -269,7 +269,7 @@
    },
    "fuente": "KNHB · hockey.nl (oficial)",
    "estado": "sin-fecha",
-   "consulta": "2026-12-19 11:11",
+   "consulta": "2026-12-19 15:28",
    "torneo": "Hoofdklasse"
   },
   {
@@ -282,7 +282,7 @@
    "tabla": {},
    "fuente": "Hockey Belgium · hockey.be (oficial)",
    "estado": "no-arranco",
-   "consulta": "2026-12-19 11:11",
+   "consulta": "2026-12-19 15:28",
    "torneo": "Belgian Hockey League"
   },
   {
@@ -296,7 +296,7 @@
    "goleadores": {},
    "fuente": "RFEH · resultadoshockey.isquad.es (oficial)",
    "estado": "no-arranco",
-   "consulta": "2026-12-19 11:11",
+   "consulta": "2026-12-19 15:28",
    "torneo": "Liga IATI · Iberdrola"
   },
   {
@@ -550,7 +550,7 @@
    },
    "fuente": "hockeybundesliga.de (oficial) + Flashscore",
    "estado": "sin-fecha",
-   "consulta": "2026-12-19 11:11",
+   "consulta": "2026-12-19 15:28",
    "torneo": "Bundesliga"
   },
   {
@@ -655,7 +655,7 @@
    },
    "fuente": "Flashscore",
    "estado": "sin-fecha",
-   "consulta": "2026-12-19 11:11",
+   "consulta": "2026-12-19 15:28",
    "torneo": "Premier Division"
   },
   {
@@ -907,7 +907,7 @@
    },
    "fuente": "Federhockey · federhockey.it (oficial)",
    "estado": "sin-fecha",
-   "consulta": "2026-12-19 11:11",
+   "consulta": "2026-12-19 15:28",
    "torneo": "Serie A Elite"
   },
   {
@@ -1252,7 +1252,7 @@
    },
    "fuente": "LarrySport TournamentTracker (AHBA)",
    "estado": "sin-fecha",
-   "consulta": "2026-12-19 11:11",
+   "consulta": "2026-12-19 15:28",
    "torneo": "Metropolitano"
   },
   {
@@ -1274,12 +1274,23 @@
      }
     ]
    ],
-   "f": [],
+   "f": [
+    [
+     "Belgium",
+     1,
+     0,
+     "Netherlands",
+     {
+      "d": "2026-12-19",
+      "fase": "RR"
+     }
+    ]
+   ],
    "goleadores": {},
    "tabla": {},
    "fuente": "European Hockey Federation · eurohockey.altiusrt.com (oficial)",
    "estado": "jugada",
-   "consulta": "2026-12-19 11:11",
+   "consulta": "2026-12-19 15:28",
    "grupo": "int",
    "flag": "un",
    "selecciones": true,
@@ -1551,7 +1562,7 @@
    },
    "fuente": "FFH · championnats.ffhockey.org (oficial)",
    "estado": "sin-fecha",
-   "consulta": "2026-12-19 11:11",
+   "consulta": "2026-12-19 15:28",
    "torneo": "Élite"
   },
   {
@@ -1567,7 +1578,7 @@
    "tabla": {},
    "fuente": "Flashscore",
    "estado": "no-arranco",
-   "consulta": "2026-12-19 11:11",
+   "consulta": "2026-12-19 15:28",
    "torneo": "Hockey One"
   }
  ]
