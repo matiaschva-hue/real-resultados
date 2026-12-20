@@ -1,6 +1,6 @@
 {
  "fecha": "20.12.2026",
- "actualizado": "2026-12-20 03:21",
+ "actualizado": "2026-12-20 10:20",
  "paises": [
   {
    "id": "nl",
@@ -269,7 +269,7 @@
    },
    "fuente": "KNHB · hockey.nl (oficial)",
    "estado": "sin-fecha",
-   "consulta": "2026-12-20 03:21",
+   "consulta": "2026-12-20 10:20",
    "torneo": "Hoofdklasse"
   },
   {
@@ -282,7 +282,7 @@
    "tabla": {},
    "fuente": "Hockey Belgium · hockey.be (oficial)",
    "estado": "no-arranco",
-   "consulta": "2026-12-20 03:21",
+   "consulta": "2026-12-20 10:20",
    "torneo": "Belgian Hockey League"
   },
   {
@@ -296,7 +296,7 @@
    "goleadores": {},
    "fuente": "RFEH · resultadoshockey.isquad.es (oficial)",
    "estado": "no-arranco",
-   "consulta": "2026-12-20 03:21",
+   "consulta": "2026-12-20 10:20",
    "torneo": "Liga IATI · Iberdrola"
   },
   {
@@ -550,7 +550,7 @@
    },
    "fuente": "hockeybundesliga.de (oficial) + Flashscore",
    "estado": "sin-fecha",
-   "consulta": "2026-12-20 03:21",
+   "consulta": "2026-12-20 10:20",
    "torneo": "Bundesliga"
   },
   {
@@ -655,7 +655,7 @@
    },
    "fuente": "Flashscore",
    "estado": "sin-fecha",
-   "consulta": "2026-12-20 03:21",
+   "consulta": "2026-12-20 10:20",
    "torneo": "Premier Division"
   },
   {
@@ -907,7 +907,7 @@
    },
    "fuente": "Federhockey · federhockey.it (oficial)",
    "estado": "sin-fecha",
-   "consulta": "2026-12-20 03:21",
+   "consulta": "2026-12-20 10:20",
    "torneo": "Serie A Elite"
   },
   {
@@ -1252,7 +1252,7 @@
    },
    "fuente": "LarrySport TournamentTracker (AHBA)",
    "estado": "sin-fecha",
-   "consulta": "2026-12-20 03:21",
+   "consulta": "2026-12-20 10:20",
    "torneo": "Metropolitano"
   },
   {
@@ -1263,26 +1263,6 @@
    "jor": {},
    "jornada": "RONDA:RR",
    "m": [
-    [
-     "Belgium",
-     3,
-     2,
-     "Netherlands",
-     {
-      "d": "2026-12-19",
-      "fase": "RR"
-     }
-    ],
-    [
-     "Spain",
-     2,
-     1,
-     "Germany",
-     {
-      "d": "2026-12-19",
-      "fase": "RR"
-     }
-    ],
     [
      "Belgium",
      3,
@@ -1314,23 +1294,13 @@
       "d": "2026-12-19",
       "fase": "RR"
      }
-    ],
-    [
-     "Belgium",
-     1,
-     0,
-     "Netherlands",
-     {
-      "d": "2026-12-19",
-      "fase": "RR"
-     }
     ]
    ],
    "goleadores": {},
    "tabla": {},
    "fuente": "European Hockey Federation · eurohockey.altiusrt.com (oficial)",
    "estado": "jugada",
-   "consulta": "2026-12-20 03:21",
+   "consulta": "2026-12-20 10:20",
    "grupo": "int",
    "flag": "un",
    "selecciones": true,
@@ -1602,7 +1572,7 @@
    },
    "fuente": "FFH · championnats.ffhockey.org (oficial)",
    "estado": "sin-fecha",
-   "consulta": "2026-12-20 03:21",
+   "consulta": "2026-12-20 10:20",
    "torneo": "Élite"
   },
   {
@@ -1618,7 +1588,7 @@
    "tabla": {},
    "fuente": "Flashscore",
    "estado": "no-arranco",
-   "consulta": "2026-12-20 03:21",
+   "consulta": "2026-12-20 10:20",
    "torneo": "Hockey One"
   }
  ]
