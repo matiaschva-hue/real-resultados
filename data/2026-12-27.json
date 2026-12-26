@@ -1,6 +1,6 @@
 {
  "fecha": "27.12.2026",
- "actualizado": "2026-12-26 02:54",
+ "actualizado": "2026-12-26 10:05",
  "paises": [
   {
    "id": "nl",
@@ -269,7 +269,7 @@
    },
    "fuente": "KNHB · hockey.nl (oficial)",
    "estado": "sin-fecha",
-   "consulta": "2026-12-26 02:54",
+   "consulta": "2026-12-26 10:05",
    "torneo": "Hoofdklasse"
   },
   {
@@ -282,7 +282,7 @@
    "tabla": {},
    "fuente": "Hockey Belgium · hockey.be (oficial)",
    "estado": "no-arranco",
-   "consulta": "2026-12-26 02:54",
+   "consulta": "2026-12-26 10:05",
    "torneo": "Belgian Hockey League"
   },
   {
@@ -296,7 +296,7 @@
    "goleadores": {},
    "fuente": "RFEH · resultadoshockey.isquad.es (oficial)",
    "estado": "no-arranco",
-   "consulta": "2026-12-26 02:54",
+   "consulta": "2026-12-26 10:05",
    "torneo": "Liga IATI · Iberdrola"
   },
   {
@@ -550,7 +550,7 @@
    },
    "fuente": "hockeybundesliga.de (oficial) + Flashscore",
    "estado": "sin-fecha",
-   "consulta": "2026-12-26 02:54",
+   "consulta": "2026-12-26 10:05",
    "torneo": "Bundesliga"
   },
   {
@@ -655,7 +655,7 @@
    },
    "fuente": "Flashscore",
    "estado": "sin-fecha",
-   "consulta": "2026-12-26 02:54",
+   "consulta": "2026-12-26 10:05",
    "torneo": "Premier Division"
   },
   {
@@ -907,7 +907,7 @@
    },
    "fuente": "Federhockey · federhockey.it (oficial)",
    "estado": "sin-fecha",
-   "consulta": "2026-12-26 02:54",
+   "consulta": "2026-12-26 10:05",
    "torneo": "Serie A Elite"
   },
   {
@@ -932,7 +932,7 @@
    },
    "fuente": "LarrySport TournamentTracker (AHBA)",
    "estado": "no-arranco",
-   "consulta": "2026-12-26 02:54",
+   "consulta": "2026-12-26 10:05",
    "torneo": "Metropolitano"
   },
   {
@@ -1201,7 +1201,7 @@
    },
    "fuente": "FFH · championnats.ffhockey.org (oficial)",
    "estado": "sin-fecha",
-   "consulta": "2026-12-26 02:54",
+   "consulta": "2026-12-26 10:05",
    "torneo": "Élite"
   },
   {
@@ -1217,7 +1217,7 @@
    "tabla": {},
    "fuente": "Flashscore",
    "estado": "no-arranco",
-   "consulta": "2026-12-26 02:54",
+   "consulta": "2026-12-26 10:05",
    "torneo": "Hockey One"
   }
  ]
